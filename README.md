@@ -6,7 +6,7 @@ Patient data is stored in a **MySQL** database using **JDBC**.
 
 **Developed by:** <Your Name>
 **Department:** Computer Science and Engineering
-**Subject:** Data Structures
+**Subject:** Object Oriented Programming
 
 ---
 
